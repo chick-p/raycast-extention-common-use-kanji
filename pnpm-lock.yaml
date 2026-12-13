@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@raycast/api':
-        specifier: ^2.14.1
-        version: 2.14.1(@types/node@26.6.11)(@types/react@19.3.0)(supports-color@8.1.1)
+        specifier: ^2.15.1
+        version: 2.15.1(@types/node@26.6.11)(@types/react@19.3.0)(supports-color@8.1.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -431,8 +431,8 @@ packages:
     resolution: {integrity: sha512-i1SKG/rnCx/uy2YYzo3mthouiV5sFC+LXbudwRbjDgHEY87uSGPQG02kRYuge5s5XDmn0c8FOqzu6IVbx1aV5w==}
     engines: {node: '>=22.0.0'}
 
-  '@raycast/api@2.14.1':
-    resolution: {integrity: sha512-kkEea03EUbSxfsvUaEDIya0W948T8riOZqokGm7UfhrxLrp7YNi+cmuQzSLnxWkhiGZFMhsdNYycAOhpXBifbg==}
+  '@raycast/api@2.15.1':
+    resolution: {integrity: sha512-AsYEUGhTLGQrWWY/LGr13oSvsNipcwRiLzR0nyiqILao9QXZ0YVmBHMnwRTryJHBNqeRUWqSsLg8+KQphE1a7g==}
     engines: {node: '>=22.22.2'}
     hasBin: true
     peerDependencies:
@@ -1554,7 +1554,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@raycast/api@2.14.1(@types/node@26.6.11)(@types/react@19.3.0)(supports-color@8.1.1)':
+  '@raycast/api@2.15.1(@types/node@26.6.11)(@types/react@19.3.0)(supports-color@8.1.1)':
     dependencies:
       '@oclif/core': 5.1.11
       '@oclif/plugin-autocomplete': 4.0.6(supports-color@8.1.1)
